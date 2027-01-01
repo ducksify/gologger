@@ -1,6 +1,6 @@
 module github.com/projectdiscovery/gologger
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/json-iterator/go v1.1.12
@@ -30,5 +30,5 @@ require (
 	github.com/therootcompany/xz v1.0.1 // indirect
 	github.com/ulikunitz/xz v0.5.14 // indirect
 	go4.org v0.0.0-20230225012048-214862532bf5 // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
